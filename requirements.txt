@@ -1,0 +1,8 @@
+numpy
+torch
+jieba
+rank_bm25
+transformers
+sentence-transformers
+fastapi
+uvicorn

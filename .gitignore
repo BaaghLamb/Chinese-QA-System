@@ -1,0 +1,9 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 模型文件
+text2vec-base-chinese/
+bge-reranker-base/
